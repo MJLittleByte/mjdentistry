@@ -1,0 +1,751 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MJ Dentistry · Pediatric &amp; Family Dentistry in Pallikaranai, Chennai</title>
+<meta name="description" content="MJ Dentistry, Pallikaranai: pediatric and family dental clinic led by Dr. P. Kirupashree, MDS (Pediatric &amp; Preventive Dentist). Painless treatment for children and adults. WhatsApp 77083 22021.">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Dentist",
+  "name": "MJ Dentistry",
+  "slogan": "Your Smile, Our Priority",
+  "telephone": "+91 77083 22021",
+  "address": { "@type": "PostalAddress", "streetAddress": "25A, Palandi Amman Koil St", "addressLocality": "Pallikaranai, Chennai", "addressRegion": "Tamil Nadu", "postalCode": "600100", "addressCountry": "IN" },
+  "openingHoursSpecification": [{ "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"], "opens": "10:00", "closes": "13:00" },
+                                { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"], "opens": "17:00", "closes": "21:00" }],
+  "medicalSpecialty": ["Pediatric", "Dentistry"]
+}
+</script>
+<style>
+  :root {
+    --navy: #062a63; --navy-2: #0c3d84; --teal: #0b93aa; --teal-2: #17b3c6;
+    --sky: #e9f7fa; --mist: #eef3fb; --ink: #0a1d3d; --muted: #44597a; --line: #d5e5ef;
+    --wa: #25d366; --grad: linear-gradient(135deg, var(--navy) 0%, var(--navy-2) 45%, var(--teal) 100%);
+    --shadow: 0 18px 50px -18px rgba(6, 42, 99, .35);
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 96px; }
+  body { margin: 0; font-family: "Plus Jakarta Sans", system-ui, sans-serif; color: var(--ink); background: #fff; line-height: 1.65; -webkit-font-smoothing: antialiased; }
+  img { display: block; max-width: 100%; }
+  h1, h2, h3, h4 { font-family: Lora, Georgia, serif; font-weight: 600; line-height: 1.15; margin: 0 0 .5em; color: var(--navy); }
+  h1 { font-size: clamp(2.4rem, 5vw, 4.1rem); letter-spacing: -.01em; }
+  h2 { font-size: clamp(1.9rem, 3.6vw, 2.8rem); }
+  h3 { font-size: 1.3rem; }
+  a { color: inherit; }
+  .wrap { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+  .eyebrow { display: inline-flex; align-items: center; gap: 10px; text-transform: uppercase; letter-spacing: .16em; font-size: .74rem; color: var(--teal); font-weight: 700; margin-bottom: 14px; }
+  .eyebrow::before { content: ""; width: 26px; height: 2px; background: currentColor; border-radius: 2px; }
+  .grad-text { background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .muted { color: var(--muted); }
+
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: .55em; padding: .95em 1.55em; border-radius: 999px; text-decoration: none; font-weight: 700; font-size: .95rem; border: 2px solid transparent; cursor: pointer; font-family: inherit; transition: transform .2s, box-shadow .2s, background .2s; }
+  .btn:hover { transform: translateY(-2px); }
+  .btn svg { width: 19px; height: 19px; fill: currentColor; flex: none; }
+  .btn-wa { background: var(--wa); color: #fff; box-shadow: 0 10px 24px -10px rgba(37, 211, 102, .8); }
+  .btn-navy { background: var(--grad); color: #fff; box-shadow: var(--shadow); }
+  .btn-line { border-color: var(--navy); color: var(--navy); background: #fff; }
+  .btn-white { background: #fff; color: var(--navy); }
+
+  /* Top bar + header */
+  .topbar { background: var(--navy); color: #cfe0f5; font-size: .82rem; }
+  .topbar .wrap { display: flex; justify-content: space-between; gap: 16px; padding-block: 9px; flex-wrap: wrap; }
+  .topbar a { color: #fff; text-decoration: none; font-weight: 600; }
+  .topbar .dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 6px; background: #7c8ba3; vertical-align: middle; }
+  .topbar .dot.open { background: #34d399; box-shadow: 0 0 0 4px rgba(52, 211, 153, .25); }
+  header { position: sticky; top: 0; z-index: 40; background: rgba(255,255,255,.94); backdrop-filter: blur(10px); transition: box-shadow .3s; }
+  header.scrolled { box-shadow: 0 8px 30px -12px rgba(6, 42, 99, .25); }
+  header .wrap { display: flex; align-items: center; gap: 28px; height: 84px; }
+  .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+  .brand img { width: 54px; height: 54px; }
+  .brand b { display: block; font-family: Lora, serif; font-size: 1.45rem; color: var(--navy-2); line-height: 1; font-weight: 600; }
+  .brand small { display: block; font-size: .7rem; letter-spacing: .08em; color: var(--navy); font-weight: 600; margin-top: 4px; }
+  nav { display: flex; gap: 26px; margin-left: auto; font-weight: 600; font-size: .92rem; white-space: nowrap; }
+  nav a { text-decoration: none; color: var(--muted); position: relative; padding: 6px 0; }
+  nav a::after { content: ""; position: absolute; left: 0; bottom: 0; width: 0; height: 2px; background: var(--teal); transition: width .25s; }
+  nav a:hover { color: var(--navy); }
+  nav a:hover::after { width: 100%; }
+
+  /* Hero */
+  .hero { position: relative; overflow: hidden; padding: 64px 0 96px; background:
+      radial-gradient(900px 500px at 85% 10%, rgba(23, 179, 198, .16), transparent 60%),
+      radial-gradient(700px 500px at 0% 100%, rgba(12, 61, 132, .10), transparent 60%),
+      linear-gradient(180deg, #f4fafd, #fff); }
+  .hero .wrap { display: grid; grid-template-columns: 1.05fr 1fr; gap: 64px; align-items: center; }
+  .hero .lead { font-size: 1.15rem; color: var(--muted); max-width: 40ch; margin: 0 0 30px; }
+  .ctas { display: flex; gap: 12px; flex-wrap: wrap; }
+  .doc-chip { display: flex; align-items: center; gap: 14px; margin-top: 36px; padding: 14px 20px 14px 14px; background: #fff; border: 1px solid var(--line); border-radius: 18px; width: fit-content; box-shadow: 0 10px 30px -18px rgba(6, 42, 99, .4); }
+  .doc-chip .av { width: 52px; height: 52px; border-radius: 14px; background: var(--grad); color: #fff; display: grid; place-items: center; font-family: Lora, serif; font-size: 1.2rem; }
+  .doc-chip b { display: block; color: var(--navy); }
+  .doc-chip span { font-size: .84rem; color: var(--muted); }
+  .hero-media { position: relative; }
+  .hero-media .main { border-radius: 240px 240px 28px 28px; overflow: hidden; aspect-ratio: 4/5; box-shadow: var(--shadow); border: 8px solid #fff; outline: 2px solid rgba(11, 147, 170, .25); }
+  .hero-media .main img { width: 100%; height: 100%; object-fit: cover; }
+  .hero-media .sub { position: absolute; left: -64px; bottom: 36px; width: 56%; border-radius: 20px; overflow: hidden; border: 6px solid #fff; box-shadow: var(--shadow); }
+  .float { position: absolute; background: #fff; border-radius: 16px; padding: 12px 16px; box-shadow: var(--shadow); font-size: .85rem; display: flex; align-items: center; gap: 10px; }
+  .float b { font-size: 1.15rem; color: var(--navy); }
+  .float.rating { top: 28px; right: -18px; }
+  .float.rating .stars { color: #f5b301; letter-spacing: 1px; }
+  .float.spec { top: 44%; right: -14px; background: var(--grad); color: #fff; line-height: 1.3; }
+  .float.spec b { color: #fff; font-size: 1rem; }
+  .ring { position: absolute; border-radius: 50%; border: 2px dashed rgba(11, 147, 170, .35); z-index: -1; }
+
+  /* Pillars */
+  .pillars { margin-top: -54px; position: relative; z-index: 5; }
+  .pillars .wrap > div { display: grid; grid-template-columns: repeat(4, 1fr); background: #fff; border-radius: 24px; box-shadow: var(--shadow); overflow: hidden; }
+  .pillar { padding: 28px 26px; display: flex; gap: 16px; align-items: flex-start; border-left: 1px solid var(--line); }
+  .pillar:first-child { border-left: 0; }
+  .ico { width: 50px; height: 50px; flex: none; border-radius: 14px; background: var(--sky); display: grid; place-items: center; color: var(--teal); }
+  .ico svg { width: 26px; height: 26px; stroke: currentColor; fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+  .pillar b { display: block; color: var(--navy); font-size: 1rem; }
+  .pillar span { color: var(--muted); font-size: .86rem; line-height: 1.5; display: block; margin-top: 2px; }
+
+  section { padding: 110px 0; }
+  .head { display: flex; justify-content: space-between; align-items: end; gap: 32px; margin-bottom: 52px; }
+  .head p { max-width: 46ch; margin: 0; color: var(--muted); }
+
+  /* Doctor */
+  .doctor .wrap { display: grid; grid-template-columns: .9fr 1.1fr; gap: 72px; align-items: center; }
+  .doc-card { position: relative; }
+  .doc-photo { aspect-ratio: 4/5; border-radius: 28px; background: var(--grad); position: relative; overflow: hidden; display: grid; place-items: center; color: #fff; box-shadow: var(--shadow); }
+  .doc-photo::before { content: ""; position: absolute; inset: 0; background: url(assets/logo.webp) center 42% / 70% no-repeat; opacity: .08; filter: brightness(10); }
+  .doc-photo .initials { font-family: Lora, serif; font-size: 5rem; position: relative; }
+  .doc-photo small { position: absolute; bottom: 22px; font-size: .78rem; opacity: .75; letter-spacing: .1em; text-transform: uppercase; }
+  .doc-badge { position: absolute; right: -24px; bottom: 40px; background: #fff; border-radius: 18px; padding: 16px 20px; box-shadow: var(--shadow); }
+  .doc-badge b { display: block; font-family: Lora, serif; font-size: 1.6rem; color: var(--teal); line-height: 1; }
+  .doc-badge span { font-size: .8rem; color: var(--muted); }
+  .creds { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 28px 0 32px; }
+  .creds div { background: var(--mist); border-radius: 16px; padding: 16px 18px; }
+  .creds b { display: block; color: var(--navy); font-size: .95rem; }
+  .creds span { color: var(--muted); font-size: .84rem; }
+  blockquote.q { margin: 0 0 30px; padding: 4px 0 4px 22px; border-left: 3px solid var(--teal); font-family: Lora, serif; font-style: italic; font-size: 1.2rem; color: var(--navy); }
+
+  /* Treatments */
+  .treat { background: linear-gradient(180deg, var(--mist), #fff); }
+  .tx { display: grid; grid-template-columns: 340px 1fr; gap: 28px; align-items: start; }
+  .tx-tabs { display: grid; gap: 6px; position: sticky; top: 110px; }
+  .tx-tab { display: flex; align-items: center; gap: 14px; padding: 12px 16px; border-radius: 14px; border: 1px solid transparent; background: transparent; cursor: pointer; text-align: left; font: 600 .95rem "Plus Jakarta Sans", sans-serif; color: var(--muted); transition: .2s; }
+  .tx-tab .ico { width: 40px; height: 40px; border-radius: 12px; background: #fff; }
+  .tx-tab .ico svg { width: 21px; height: 21px; }
+  .tx-tab:hover { color: var(--navy); background: #fff; }
+  .tx-tab[aria-selected="true"] { background: #fff; color: var(--navy); border-color: var(--line); box-shadow: 0 10px 30px -18px rgba(6,42,99,.5); }
+  .tx-tab[aria-selected="true"] .ico { background: var(--grad); color: #fff; }
+  .tx-tab .tag { margin-left: auto; font-size: .66rem; background: var(--teal); color: #fff; padding: 3px 8px; border-radius: 999px; letter-spacing: .04em; }
+  .tx-panel { background: #fff; border-radius: 28px; overflow: hidden; box-shadow: var(--shadow); display: none; grid-template-columns: 1fr 1fr; min-height: 520px; }
+  .tx-panel.on { display: grid; animation: fade .4s ease; }
+  @keyframes fade { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+  .tx-panel .body { padding: 40px; display: flex; flex-direction: column; }
+  .tx-panel .body p { color: var(--muted); margin: 0 0 18px; }
+  .tx-panel ul { list-style: none; padding: 0; margin: 0 0 28px; display: grid; gap: 10px; }
+  .tx-panel li { display: flex; gap: 12px; align-items: flex-start; font-size: .95rem; }
+  .tx-panel li::before { content: ""; flex: none; width: 20px; height: 20px; margin-top: 2px; border-radius: 50%; background: var(--sky) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230b93aa' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") center / 12px no-repeat; }
+  .tx-panel .body .btn { margin-top: auto; align-self: flex-start; }
+  .tx-panel .media { position: relative; background: var(--grad); }
+  .tx-panel .media img { width: 100%; height: 100%; object-fit: cover; object-position: center 70%; opacity: .92; }
+  .tx-panel .media .cap { position: absolute; left: 20px; right: 20px; bottom: 20px; background: rgba(6, 42, 99, .78); backdrop-filter: blur(6px); color: #fff; border-radius: 16px; padding: 14px 18px; font-size: .88rem; }
+
+  /* Kids */
+  .kids { background: var(--grad); color: #fff; position: relative; overflow: hidden; }
+  .kids::before { content: ""; position: absolute; width: 700px; height: 700px; right: -200px; top: -260px; background: url(assets/logo.webp) center / contain no-repeat; opacity: .06; filter: brightness(10); }
+  .kids h2, .kids h3 { color: #fff; }
+  .kids .eyebrow { color: #8fe3ef; }
+  .kids .head p { color: #cde3f5; }
+  .ages { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; position: relative; }
+  .ages::before { content: ""; position: absolute; top: 34px; left: 8%; right: 8%; height: 2px; background: repeating-linear-gradient(90deg, rgba(255,255,255,.4) 0 8px, transparent 8px 16px); }
+  .age { position: relative; background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.18); border-radius: 22px; padding: 70px 24px 26px; backdrop-filter: blur(4px); transition: background .25s, transform .25s; }
+  .age:hover { background: rgba(255,255,255,.14); transform: translateY(-4px); }
+  .age .n { position: absolute; top: 12px; left: 24px; width: 46px; height: 46px; border-radius: 50%; background: #fff; color: var(--navy); display: grid; place-items: center; font-weight: 700; font-size: .78rem; box-shadow: 0 0 0 6px rgba(255,255,255,.15); }
+  .age ul { padding-left: 18px; margin: 10px 0 0; color: #d8e9f7; font-size: .9rem; }
+  .first-visit { display: grid; grid-template-columns: 1fr 1.1fr; gap: 48px; align-items: center; margin-top: 72px; background: #fff; color: var(--ink); border-radius: 28px; overflow: hidden; }
+  .first-visit img { width: 100%; height: 100%; object-fit: cover; object-position: center 75%; min-height: 380px; }
+  .first-visit .txt { padding: 40px 40px 40px 0; }
+  .first-visit h3 { color: var(--navy); font-size: 1.7rem; }
+  .steps { counter-reset: s; display: grid; gap: 14px; margin: 18px 0 26px; }
+  .steps div { counter-increment: s; display: flex; gap: 14px; align-items: flex-start; }
+  .steps div::before { content: counter(s); flex: none; width: 30px; height: 30px; border-radius: 50%; background: var(--sky); color: var(--teal); font-weight: 700; display: grid; place-items: center; font-size: .85rem; }
+  .steps b { color: var(--navy); }
+  .steps span { color: var(--muted); display: block; font-size: .9rem; }
+
+  /* Why */
+  .why-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+  .why-card { border: 1px solid var(--line); border-radius: 22px; padding: 30px; background: #fff; transition: .25s; }
+  .why-card:hover { border-color: transparent; box-shadow: var(--shadow); transform: translateY(-4px); }
+  .why-card .ico { margin-bottom: 18px; }
+  .why-card p { color: var(--muted); margin: 0; font-size: .93rem; }
+
+  /* Gallery */
+  .gallery { display: grid; grid-template-columns: repeat(4, 1fr); grid-auto-rows: 210px; gap: 16px; }
+  .gallery button { padding: 0; border: 0; border-radius: 20px; overflow: hidden; cursor: zoom-in; position: relative; background: var(--mist); }
+  .gallery img { width: 100%; height: 100%; object-fit: cover; transition: transform .6s; }
+  .gallery button:hover img { transform: scale(1.06); }
+  .gallery button span { position: absolute; left: 12px; bottom: 12px; background: rgba(6, 42, 99, .75); color: #fff; font-size: .78rem; padding: 4px 10px; border-radius: 999px; }
+  .g-tall { grid-row: span 2; }
+  .g-wide { grid-column: span 2; }
+  dialog { border: 0; padding: 0; background: transparent; max-width: min(92vw, 1100px); }
+  dialog::backdrop { background: rgba(6, 20, 50, .85); }
+  dialog img { max-height: 86vh; border-radius: 16px; }
+  dialog button { position: absolute; top: 10px; right: 10px; width: 40px; height: 40px; border-radius: 50%; border: 0; background: #fff; font-size: 1.3rem; cursor: pointer; }
+
+  /* Reviews */
+  .reviews { display: grid; grid-template-columns: 320px 1fr; gap: 28px; align-items: stretch; }
+  .score { background: var(--grad); color: #fff; border-radius: 26px; padding: 36px; display: flex; flex-direction: column; justify-content: center; }
+  .score .big { font-family: Lora, serif; font-size: 4.4rem; line-height: 1; }
+  .score .stars { color: #ffd54a; font-size: 1.3rem; letter-spacing: 3px; margin: 6px 0 10px; }
+  .score p { color: #d4e5f6; margin: 0 0 22px; }
+  .rv-list { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  .rv { border: 1px solid var(--line); border-radius: 22px; padding: 26px; background: #fff; display: flex; flex-direction: column; }
+  .rv .stars { color: #f5b301; letter-spacing: 2px; }
+  .rv p { font-family: Lora, serif; font-size: 1.02rem; margin: 12px 0 18px; flex: 1; color: var(--muted); font-style: italic; }
+  .rv .who { display: flex; gap: 10px; align-items: center; font-size: .86rem; }
+  .rv .who i { width: 36px; height: 36px; border-radius: 50%; background: var(--sky); color: var(--teal); display: grid; place-items: center; font-style: normal; font-weight: 700; }
+
+  /* FAQ */
+  .faq { background: var(--mist); }
+  .faq .wrap { display: grid; grid-template-columns: .8fr 1.2fr; gap: 64px; }
+  .faq aside { position: sticky; top: 120px; align-self: start; }
+  details { background: #fff; border-radius: 18px; margin-bottom: 12px; padding: 20px 24px; transition: box-shadow .2s; }
+  details[open] { box-shadow: 0 14px 34px -20px rgba(6, 42, 99, .45); }
+  summary { cursor: pointer; list-style: none; display: flex; justify-content: space-between; gap: 16px; font-weight: 700; color: var(--navy); }
+  summary::-webkit-details-marker { display: none; }
+  summary::after { content: "+"; flex: none; width: 28px; height: 28px; border-radius: 50%; background: var(--sky); color: var(--teal); display: grid; place-items: center; transition: transform .25s; }
+  details[open] summary::after { transform: rotate(45deg); }
+  details p { color: var(--muted); margin: 12px 0 0; }
+
+  /* Visit */
+  .visit .wrap { display: grid; grid-template-columns: 1.05fr .95fr; gap: 28px; }
+  .enquiry { background: #fff; border: 1px solid var(--line); border-radius: 28px; padding: 40px; box-shadow: var(--shadow); }
+  form { display: grid; gap: 14px; margin-top: 22px; }
+  .row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  label { font-size: .8rem; font-weight: 600; color: var(--navy); display: grid; gap: 6px; }
+  input, select, textarea { font: inherit; font-size: .95rem; padding: .85em 1em; border: 1.5px solid var(--line); border-radius: 14px; background: #fbfdff; color: var(--ink); transition: border-color .2s, box-shadow .2s; }
+  input:focus, select:focus, textarea:focus { outline: 0; border-color: var(--teal); box-shadow: 0 0 0 4px rgba(11, 147, 170, .15); }
+  textarea { min-height: 96px; resize: vertical; }
+  .seg { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .seg input { position: absolute; opacity: 0; pointer-events: none; }
+  .seg span { display: block; text-align: center; padding: .8em; border: 1.5px solid var(--line); border-radius: 14px; cursor: pointer; font-weight: 600; color: var(--muted); transition: .2s; }
+  .seg input:checked + span { border-color: var(--teal); background: var(--sky); color: var(--navy); }
+  .note { font-size: .8rem; color: var(--muted); text-align: center; margin: 4px 0 0; }
+  .info-card { background: var(--grad); color: #fff; border-radius: 28px; padding: 36px; display: grid; gap: 22px; align-content: start; }
+  .info-card h3 { color: #fff; }
+  .info-card .lbl { font-size: .72rem; text-transform: uppercase; letter-spacing: .14em; color: #8fe3ef; font-weight: 700; display: block; margin-bottom: 4px; }
+  .info-card a { color: #fff; }
+  .hours { width: 100%; border-collapse: collapse; font-size: .92rem; }
+  .hours td { padding: 7px 0; border-bottom: 1px solid rgba(255,255,255,.14); }
+  .hours td:last-child { text-align: right; }
+  .hours tr.today td { color: #8fe3ef; font-weight: 700; }
+  .status { display: inline-flex; align-items: center; gap: 8px; background: rgba(255,255,255,.14); padding: 6px 12px; border-radius: 999px; font-size: .85rem; font-weight: 600; }
+  .map { margin-top: 28px; border-radius: 28px; overflow: hidden; box-shadow: var(--shadow); height: 380px; }
+  .map iframe { width: 100%; height: 100%; border: 0; }
+
+  footer { background: #041d46; color: #a9bfdc; padding: 64px 0 36px; font-size: .9rem; }
+  footer .wrap { display: grid; grid-template-columns: 1.6fr 1fr 1fr 1fr; gap: 36px; }
+  footer h4 { color: #fff; font-family: "Plus Jakarta Sans"; font-size: .95rem; margin-bottom: 14px; }
+  footer a { color: #a9bfdc; text-decoration: none; display: block; margin-bottom: 8px; }
+  footer a:hover { color: #fff; }
+  footer .brand-f { display: flex; gap: 12px; align-items: center; margin-bottom: 16px; }
+  footer .brand-f img { width: 54px; background: #fff; border-radius: 14px; padding: 4px; }
+  footer .brand-f b { font-family: Lora, serif; color: #fff; font-size: 1.35rem; display: block; }
+  footer .legal { grid-column: 1 / -1; border-top: 1px solid #16356a; padding-top: 22px; font-size: .8rem; display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+
+  .wa-float { position: fixed; right: 22px; bottom: 22px; z-index: 50; display: flex; align-items: center; gap: 12px; text-decoration: none; }
+  .wa-float .bubble { background: #fff; color: var(--navy); padding: 10px 16px; border-radius: 16px 16px 4px 16px; font-size: .86rem; font-weight: 600; box-shadow: var(--shadow); opacity: 0; transform: translateX(10px); transition: .35s; }
+  .wa-float.hint .bubble, .wa-float:hover .bubble { opacity: 1; transform: none; }
+  .wa-float .btn-round { width: 62px; height: 62px; border-radius: 50%; background: var(--wa); display: grid; place-items: center; box-shadow: 0 12px 28px -8px rgba(37, 211, 102, .7); animation: pulse 2.6s infinite; }
+  .wa-float svg { width: 32px; height: 32px; fill: #fff; }
+  @keyframes pulse { 0%, 100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, .45); } 60% { box-shadow: 0 0 0 16px rgba(37, 211, 102, 0); } }
+  .mbar { display: none; }
+
+  .reveal { opacity: 0; transform: translateY(24px); transition: opacity .7s ease, transform .7s ease; }
+  .reveal.in { opacity: 1; transform: none; }
+  @media (prefers-reduced-motion: reduce) { .reveal { opacity: 1; transform: none; } * { animation: none !important; scroll-behavior: auto !important; } }
+
+  .brand span, .btn { white-space: nowrap; }
+  .hdr-cta { display: flex; gap: 10px; }
+  @media (max-width: 1240px) { nav { gap: 18px; font-size: .88rem; } header .wrap { gap: 20px; } header .btn-line { display: none; } }
+  @media (max-width: 1000px) {
+    nav, header .btn-line { display: none; }
+    header .wrap { justify-content: space-between; }
+    .hero .wrap, .doctor .wrap, .faq .wrap, .visit .wrap, .first-visit, .reviews { grid-template-columns: 1fr; }
+    .hero-media { margin: 0 24px 0 56px; }
+    .pillars .wrap > div, .ages, .why-grid, .rv-list { grid-template-columns: 1fr 1fr; }
+    .pillar:nth-child(3) { border-left: 0; }
+    .pillar { border-top: 1px solid var(--line); }
+    .ages::before { display: none; }
+    .tx { grid-template-columns: 1fr; }
+    .tx-tabs { position: static; grid-auto-flow: column; grid-auto-columns: max-content; overflow-x: auto; padding-bottom: 8px; }
+    .tx-tab .tag { display: none; }
+    .tx-panel.on { grid-template-columns: 1fr; }
+    .tx-panel .media { height: 240px; order: -1; }
+    .first-visit .txt { padding: 0 28px 32px; }
+    .gallery { grid-template-columns: 1fr 1fr; }
+    .faq aside { position: static; }
+    .head { flex-direction: column; align-items: start; }
+    footer .wrap { grid-template-columns: 1fr 1fr; }
+  }
+  @media (max-width: 640px) {
+    section { padding: 80px 0; }
+    .pillars .wrap > div, .ages, .why-grid, .rv-list, .creds, .row { grid-template-columns: 1fr; }
+    .pillar { border-left: 0; }
+    .hero-media .sub { left: -40px; width: 60%; }
+    .float.spec { display: none; }
+    .doc-badge { right: 12px; }
+    .g-wide { grid-column: span 2; }
+    .wa-float { display: none; }
+    .mbar { display: grid; grid-template-columns: 1fr 1fr; position: fixed; left: 0; right: 0; bottom: 0; z-index: 50; box-shadow: 0 -8px 30px rgba(6, 42, 99, .2); }
+    .mbar a { padding: 15px; text-align: center; font-weight: 700; color: #fff; text-decoration: none; display: flex; justify-content: center; align-items: center; gap: 8px; }
+    .mbar svg { width: 20px; height: 20px; fill: #fff; }
+    footer { padding-bottom: 90px; }
+    .topbar .addr { display: none; }
+    header .hdr-cta { display: none; }
+    header .wrap { height: 72px; }
+    .brand img { width: 46px; height: 46px; }
+    .topbar .wrap > span:last-child { display: none; }
+  }
+</style>
+</head>
+<body data-wa-number="917708322021" data-clinic="MJ Dentistry">
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-wa" viewBox="0 0 24 24"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2-1.42.25-.7.25-1.29.18-1.41-.08-.13-.27-.2-.57-.35m-5.42 7.4a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.89 7c0 5.45-4.44 9.88-9.89 9.88m8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.69 1.45c6.55 0 11.89-5.34 11.89-11.89 0-3.18-1.24-6.17-3.48-8.42z"/></symbol>
+  <symbol id="i-tooth" viewBox="0 0 24 24"><path d="M12 5.5C10 4 6.5 3.4 5 5.5 3.4 7.8 4.4 11 5.2 13c.7 1.8 1 6.8 2.9 6.8 1.5 0 1.4-4.3 3.9-4.3s2.4 4.3 3.9 4.3c1.9 0 2.2-5 2.9-6.8.8-2 1.8-5.2.2-7.5-1.5-2.1-5-1.5-7 0z"/></symbol>
+  <symbol id="i-child" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M8.8 14.2c1.6 1.8 4.8 1.8 6.4 0"/><circle cx="9.2" cy="10.2" r=".6" fill="currentColor"/><circle cx="14.8" cy="10.2" r=".6" fill="currentColor"/><path d="M12 3.5c-1.2 1-1.2 2.4 0 3"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7 3v5.5c0 4.3-3 7.7-7 9.5-4-1.8-7-5.2-7-9.5V6z"/><path d="M9 12l2.2 2.2L15.5 10"/></symbol>
+  <symbol id="i-implant" viewBox="0 0 24 24"><path d="M8 3.5h8c.6 2.6-.4 4.5-4 4.5S7.4 6.1 8 3.5z"/><path d="M9 10.5h6M9.5 13.5h5M10 16.5h4M11 19.5h2M10 8v12M14 8v12"/></symbol>
+  <symbol id="i-crown" viewBox="0 0 24 24"><path d="M4 9l3.5 3L12 5l4.5 7L20 9l-1.5 9h-13z"/><path d="M6 21h12"/></symbol>
+  <symbol id="i-braces" viewBox="0 0 24 24"><rect x="3" y="8" width="5" height="8" rx="1.5"/><rect x="9.5" y="8" width="5" height="8" rx="1.5"/><rect x="16" y="8" width="5" height="8" rx="1.5"/><path d="M2 12h20"/></symbol>
+  <symbol id="i-root" viewBox="0 0 24 24"><path d="M12 5.5C10 4 6.5 3.4 5 5.5 3.4 7.8 4.4 11 5.2 13c.7 1.8 1 6.8 2.9 6.8 1.5 0 1.4-4.3 3.9-4.3s2.4 4.3 3.9 4.3c1.9 0 2.2-5 2.9-6.8.8-2 1.8-5.2.2-7.5-1.5-2.1-5-1.5-7 0z"/><path d="M10 9v5M14 9v5"/></symbol>
+  <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 16l.7 2 2 .7-2 .7-.7 2-.7-2-2-.7 2-.7z"/></symbol>
+  <symbol id="i-gum" viewBox="0 0 24 24"><path d="M3 9c3 2 15 2 18 0"/><path d="M6 10.5v5c0 1.5 2.5 1.5 2.5 0v-5M10.8 11v5.5c0 1.5 2.5 1.5 2.5 0V11M15.5 10.5v5c0 1.5 2.5 1.5 2.5 0v-5"/></symbol>
+  <symbol id="i-surgery" viewBox="0 0 24 24"><path d="M14.5 4.5l5 5L9 20H4v-5z"/><path d="M12 7l5 5"/></symbol>
+  <symbol id="i-jaw" viewBox="0 0 24 24"><path d="M4 8c0 7 3.5 12 8 12s8-5 8-12"/><path d="M4 8c2 1.5 4.5 2 8 2s6-.5 8-2"/><path d="M8 13h8"/></symbol>
+  <symbol id="i-pulse" viewBox="0 0 24 24"><path d="M3 12h4l2-5 4 10 2-5h6"/></symbol>
+  <symbol id="i-monitor" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-7.5-4.5-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.5-7.5 10-7.5 10z"/></symbol>
+  <symbol id="i-family" viewBox="0 0 24 24"><circle cx="7" cy="6" r="2.2"/><circle cx="17" cy="6" r="2.2"/><circle cx="12" cy="11" r="1.7"/><path d="M3.5 20v-5.5A3.5 3.5 0 0 1 7 11h0a3.5 3.5 0 0 1 3 1.7M20.5 20v-5.5A3.5 3.5 0 0 0 17 11h0a3.5 3.5 0 0 0-3 1.7M9.5 20v-3a2.5 2.5 0 0 1 5 0v3"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-cash" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/><path d="M6 9v.01M18 15v.01"/></symbol>
+</svg>
+
+<div class="topbar">
+  <div class="wrap">
+    <span><span class="dot" data-open-dot></span><span data-open-text>Mon–Sat 10 AM–1 PM &amp; 5–9 PM</span><span class="addr"> &nbsp;·&nbsp; 25A, Palandi Amman Koil St, Pallikaranai</span></span>
+    <span>Appointments: <a href="tel:+917708322021">+91 77083 22021</a></span>
+  </div>
+</div>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="#"><img src="assets/logo.webp" alt="MJ Dentistry logo" width="54" height="54"><span><b>MJ Dentistry</b><small>Pediatric &amp; Family Dentistry</small></span></a>
+    <nav>
+      <a href="#doctor">Our dentist</a>
+      <a href="#treatments">Treatments</a>
+      <a href="#kids">Kids' dentistry</a>
+      <a href="#clinic">Clinic</a>
+      <a href="#faq">FAQ</a>
+      <a href="#visit">Contact</a>
+    </nav>
+    <div class="hdr-cta">
+      <a class="btn btn-line" href="tel:+917708322021">Call</a>
+      <a class="btn btn-navy" href="#visit">Book a visit</a>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="eyebrow">Pallikaranai · Chennai</div>
+      <h1>Healthy children, <span class="grad-text">happy smiles</span>, brighter tomorrow.</h1>
+      <p class="lead">A specialist pediatric and family dental clinic. Gentle, painless care for your little ones and complete dental treatment for every member of the family, under one roof.</p>
+      <div class="ctas">
+        <a class="btn btn-wa" data-wa="Hello MJ Dentistry, I would like to ask a question."><svg><use href="#i-wa"/></svg>Ask on WhatsApp</a>
+        <a class="btn btn-line" href="#treatments">Explore treatments</a>
+      </div>
+      <div class="doc-chip">
+        <div class="av">PK</div>
+        <div><b>Dr. P. Kirupashree, M.D.S</b><span>Pediatric &amp; Preventive Dentist · Reg. No. 31512</span></div>
+      </div>
+    </div>
+    <div class="hero-media reveal">
+      <div class="ring" style="width:520px;height:520px;right:-120px;top:-60px"></div>
+      <div class="main"><img src="assets/img/treatment-chair-blue.webp" alt="Treatment room at MJ Dentistry with a modern dental chair"></div>
+      <div class="sub"><img src="assets/img/signboard-day.webp" alt="MJ Dentistry signboard, Pallikaranai"></div>
+      <div class="float rating"><span class="stars">★★★★★</span><span><b>5.0</b> on Google</span></div>
+      <div class="float spec"><svg width="22" height="22" style="stroke:#fff;fill:none;stroke-width:1.8"><use href="#i-child"/></svg><span><b>Kids' specialist</b><br>in-house</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="pillars">
+  <div class="wrap"><div class="reveal">
+    <div class="pillar"><div class="ico"><svg><use href="#i-child"/></svg></div><div><b>Child-friendly dentistry</b><span>Gentle, caring approach that keeps kids smiling.</span></div></div>
+    <div class="pillar"><div class="ico"><svg><use href="#i-monitor"/></svg></div><div><b>Digital dental technology</b><span>Accurate diagnosis and precise treatment.</span></div></div>
+    <div class="pillar"><div class="ico"><svg><use href="#i-heart"/></svg></div><div><b>Comfort &amp; painless care</b><span>Relaxed, pain-free treatment in a calm space.</span></div></div>
+    <div class="pillar"><div class="ico"><svg><use href="#i-family"/></svg></div><div><b>Complete family dentistry</b><span>Care for every member of your family.</span></div></div>
+  </div></div>
+</div>
+
+<section id="doctor" class="doctor">
+  <div class="wrap">
+    <div class="doc-card reveal">
+      <div class="doc-photo"><span class="initials">Dr. PK</span><small>Doctor's photo goes here</small></div>
+      <div class="doc-badge"><b>M.D.S</b><span>Pediatric &amp; Preventive<br>Dentistry</span></div>
+    </div>
+    <div class="reveal">
+      <div class="eyebrow">Meet your dentist</div>
+      <h2>Dr. P. Kirupashree</h2>
+      <p class="muted" style="font-size:1.08rem">A specialist in child dental care with a Master's degree in Pediatric and Preventive Dentistry. Dr. Kirupashree founded MJ Dentistry so that families in Pallikaranai have a calm, trustworthy place where children feel safe and parents feel informed.</p>
+      <div class="creds">
+        <div><b>M.D.S, Pedodontics</b><span>Pediatric &amp; Preventive Dentistry</span></div>
+        <div><b>Reg. No. 31512</b><span>Tamil Nadu Dental Council</span></div>
+        <div><b>Children &amp; adults</b><span>Specialist kids' care, full family dentistry</span></div>
+        <div><b>English · தமிழ்</b><span>Languages spoken</span></div>
+      </div>
+      <blockquote class="q">“Every child deserves a dental visit they look forward to. When the first visits are happy, good habits last a lifetime.”</blockquote>
+      <a class="btn btn-navy" data-wa="Hello Dr. Kirupashree, I would like to book a consultation.">Book a consultation</a>
+    </div>
+  </div>
+</section>
+
+<section id="treatments" class="treat">
+  <div class="wrap">
+    <div class="head reveal">
+      <div><div class="eyebrow">Our treatments</div><h2>Complete dental care,<br>from first tooth to full smile.</h2></div>
+      <p>Choose a category to see what we offer. Not sure what you need? Message us on WhatsApp and describe the problem.</p>
+    </div>
+    <div class="tx reveal">
+      <div class="tx-tabs" role="tablist">
+        <button class="tx-tab" role="tab" aria-selected="true" data-tab="kids"><span class="ico"><svg><use href="#i-child"/></svg></span>Children's Dentistry<span class="tag">Specialty</span></button>
+        <button class="tx-tab" role="tab" data-tab="prev"><span class="ico"><svg><use href="#i-shield"/></svg></span>Preventive Care</button>
+        <button class="tx-tab" role="tab" data-tab="rct"><span class="ico"><svg><use href="#i-root"/></svg></span>Root Canal &amp; Tooth Repair</button>
+        <button class="tx-tab" role="tab" data-tab="braces"><span class="ico"><svg><use href="#i-braces"/></svg></span>Braces &amp; Clear Aligners</button>
+        <button class="tx-tab" role="tab" data-tab="implant"><span class="ico"><svg><use href="#i-implant"/></svg></span>Implants &amp; Tooth Replacement</button>
+        <button class="tx-tab" role="tab" data-tab="crown"><span class="ico"><svg><use href="#i-crown"/></svg></span>Crowns &amp; Bridges</button>
+        <button class="tx-tab" role="tab" data-tab="esth"><span class="ico"><svg><use href="#i-spark"/></svg></span>Esthetic Dentistry</button>
+        <button class="tx-tab" role="tab" data-tab="gum"><span class="ico"><svg><use href="#i-gum"/></svg></span>Gum Care</button>
+        <button class="tx-tab" role="tab" data-tab="surg"><span class="ico"><svg><use href="#i-surgery"/></svg></span>Extraction &amp; Oral Surgery</button>
+        <button class="tx-tab" role="tab" data-tab="tmj"><span class="ico"><svg><use href="#i-jaw"/></svg></span>Jaw &amp; TMJ Care</button>
+        <button class="tx-tab" role="tab" data-tab="cond"><span class="ico"><svg><use href="#i-pulse"/></svg></span>Oral Health Conditions</button>
+      </div>
+
+      <div>
+        <article class="tx-panel on" data-panel="kids">
+          <div class="body">
+            <h3>Children's Dentistry</h3>
+            <p>Our specialty. Specialist care from your child's first tooth to their teens, delivered with patience, play and gentle techniques.</p>
+            <ul><li>Pediatric dental check-up</li><li>Pediatric scaling &amp; oral prophylaxis</li><li>Fluoride application &amp; pit and fissure sealants</li><li>Pediatric tooth-coloured fillings</li><li>Pulpotomy &amp; pulpectomy (baby tooth root canal)</li><li>Stainless steel &amp; pediatric zirconia crowns</li><li>Space maintainers &amp; habit-correction appliances</li><li>Myofunctional appliances</li><li>Milk tooth extraction</li></ul>
+            <a class="btn btn-wa" data-wa="Hello MJ Dentistry, I'd like to book a visit for my child."><svg><use href="#i-wa"/></svg>Ask about my child</a>
+          </div>
+          <div class="media"><img src="assets/img/treatment-chair-blue.webp" alt="" loading="lazy"><div class="cap">Led by Dr. Kirupashree, M.D.S, Pediatric &amp; Preventive Dentist</div></div>
+        </article>
+        <article class="tx-panel" data-panel="prev">
+          <div class="body">
+            <h3>Preventive Dental Care</h3>
+            <p>Stop problems before they start. Regular check-ups save pain, time and money.</p>
+            <ul><li>Dental check-up &amp; consultation</li><li>Oral health assessment</li><li>Scaling &amp; polishing</li><li>Oral prophylaxis</li><li>Fluoride application</li><li>Pit &amp; fissure sealants</li></ul>
+            <a class="btn btn-wa" data-wa="Hello MJ Dentistry, I'd like to book a check-up and cleaning."><svg><use href="#i-wa"/></svg>Book a check-up</a>
+          </div>
+          <div class="media"><img src="assets/img/treatment-room.webp" alt="" loading="lazy"><div class="cap">Check-ups recommended every 6 months</div></div>
+        </article>
+        <article class="tx-panel" data-panel="rct">
+          <div class="body">
+            <h3>Root Canal &amp; Tooth Repair</h3>
+            <p>Save your natural tooth with comfortable, carefully planned treatment.</p>
+            <ul><li>Root canal &amp; re-root canal treatment</li><li>Dental fillings &amp; tooth-coloured restorations</li><li>Pulp capping</li><li>Post &amp; core build-up</li><li>Apexification</li></ul>
+            <a class="btn btn-wa" data-wa="Hello MJ Dentistry, I have tooth pain and want to ask about root canal treatment."><svg><use href="#i-wa"/></svg>Ask about tooth pain</a>
+          </div>
+          <div class="media"><img src="assets/img/treatment-chair-grey.webp" alt="" loading="lazy"><div class="cap">Painless treatment under effective local anaesthesia</div></div>
+        </article>
+        <article class="tx-panel" data-panel="braces">
+          <div class="body">
+            <h3>Braces &amp; Clear Aligners</h3>
+            <p>Straighter teeth and a healthier bite, for children, teens and adults.</p>
+            <ul><li>Metal, ceramic &amp; self-ligating braces</li><li>Clear aligners</li><li>Functional &amp; removable orthodontic appliances</li><li>Palatal expansion &amp; habit-correction appliances</li><li>Space maintainers &amp; retainers</li></ul>
+            <a class="btn btn-wa" data-wa="Hello MJ Dentistry, I'd like to know about braces or aligners."><svg><use href="#i-wa"/></svg>Ask about braces</a>
+          </div>
+          <div class="media"><img src="assets/img/treatment-room.webp" alt="" loading="lazy"><div class="cap">Early orthodontic check recommended by age 7</div></div>
+        </article>
+        <article class="tx-panel" data-panel="implant">
+          <div class="body">
+            <h3>Dental Implants &amp; Tooth Replacement</h3>
+            <p>Replace missing teeth with options that look, feel and work like your own.</p>
+            <ul><li>Dental implants</li><li>Immediate-loading &amp; full-arch implants (All-on-4)</li><li>Single &amp; multiple tooth replacement</li><li>Implant-supported crowns &amp; dentures</li><li>Complete, partial &amp; flexible dentures</li><li>Bone grafting, socket preservation &amp; sinus lift</li></ul>
+            <a class="btn btn-wa" data-wa="Hello MJ Dentistry, I'd like to know about replacing missing teeth."><svg><use href="#i-wa"/></svg>Ask about implants</a>
+          </div>
+          <div class="media"><img src="assets/img/treatment-chair-grey.webp" alt="" loading="lazy"><div class="cap">Treatment plan and cost explained before we begin</div></div>
+        </article>
+        <article class="tx-panel" data-panel="crown">
+          <div class="body">
+            <h3>Crowns &amp; Bridges</h3>
+            <p>Strong, natural-looking caps and bridges to restore damaged or missing teeth.</p>
+            <ul><li>Dental crowns &amp; bridges</li><li>Zirconia &amp; all-ceramic crowns</li><li>PFM (porcelain-fused-to-metal) crowns</li><li>Implant-supported crowns</li><li>Temporary crowns</li><li>Crown recementation &amp; repair</li></ul>
+            <a class="btn btn-wa" data-wa="Hello MJ Dentistry, I'd like to know about crowns and bridges."><svg><use href="#i-wa"/></svg>Ask about crowns</a>
+          </div>
+          <div class="media"><img src="assets/img/treatment-chair-blue.webp" alt="" loading="lazy"><div class="cap">Colour-matched to your natural teeth</div></div>
+        </article>
+        <article class="tx-panel" data-panel="esth">
+          <div class="body">
+            <h3>Esthetic Dentistry</h3>
+            <p>Brighter, more confident smiles with safe cosmetic treatments.</p>
+            <ul><li>Bleaching &amp; teeth whitening</li><li>Smile makeover &amp; digital smile design</li><li>Veneers</li><li>Tooth jewellery</li><li>Gum contouring &amp; gum depigmentation</li></ul>
+            <a class="btn btn-wa" data-wa="Hello MJ Dentistry, I'd like to know about teeth whitening or a smile makeover."><svg><use href="#i-wa"/></svg>Ask about my smile</a>
+          </div>
+          <div class="media"><img src="assets/img/reception-desk.webp" alt="" loading="lazy"><div class="cap">Smile design planned around your face and goals</div></div>
+        </article>
+        <article class="tx-panel" data-panel="gum">
+          <div class="body">
+            <h3>Gum Care</h3>
+            <p>Healthy gums are the foundation of healthy teeth.</p>
+            <ul><li>Scaling &amp; root planing</li><li>Laser gum therapy</li><li>Periodontal flap surgery</li><li>Gum contouring &amp; crown lengthening</li><li>Gum grafting &amp; frenectomy</li><li>Periodontal splinting</li></ul>
+            <a class="btn btn-wa" data-wa="Hello MJ Dentistry, my gums are bleeding. Can I get a check-up?"><svg><use href="#i-wa"/></svg>Ask about gum problems</a>
+          </div>
+          <div class="media"><img src="assets/img/treatment-room.webp" alt="" loading="lazy"><div class="cap">Bleeding gums? Don't ignore them; early care is simple</div></div>
+        </article>
+        <article class="tx-panel" data-panel="surg">
+          <div class="body">
+            <h3>Tooth Extraction &amp; Oral Surgery</h3>
+            <p>Careful, comfortable procedures with clear after-care guidance.</p>
+            <ul><li>Tooth &amp; wisdom tooth extraction</li><li>Minor oral surgical procedures</li><li>Cyst removal &amp; oral biopsy</li><li>Apicoectomy, incision &amp; drainage</li><li>Bone grafting, socket preservation &amp; sinus lift</li><li>Dental &amp; facial trauma management</li></ul>
+            <a class="btn btn-wa" data-wa="Hello MJ Dentistry, I'd like to ask about a tooth extraction."><svg><use href="#i-wa"/></svg>Ask about extraction</a>
+          </div>
+          <div class="media"><img src="assets/img/treatment-chair-grey.webp" alt="" loading="lazy"><div class="cap">Strict sterilisation for every procedure</div></div>
+        </article>
+        <article class="tx-panel" data-panel="tmj">
+          <div class="body">
+            <h3>Jaw Correction &amp; TMJ Care</h3>
+            <p>Relief for jaw pain, clicking and teeth grinding.</p>
+            <ul><li>TMJ disorder management</li><li>Occlusal splints / night guards</li><li>Custom sports mouthguards</li><li>Jaw fracture management</li><li>Corrective jaw surgery (by referral)</li></ul>
+            <a class="btn btn-wa" data-wa="Hello MJ Dentistry, I have jaw pain / teeth grinding."><svg><use href="#i-wa"/></svg>Ask about jaw pain</a>
+          </div>
+          <div class="media"><img src="assets/img/treatment-chair-blue.webp" alt="" loading="lazy"><div class="cap">Custom-made guards for kids' sports too</div></div>
+        </article>
+        <article class="tx-panel" data-panel="cond">
+          <div class="body">
+            <h3>Oral Health Conditions</h3>
+            <p>Diagnosis and treatment for common, everyday mouth problems.</p>
+            <ul><li>Mouth ulcer &amp; oral lesion assessment</li><li>Tooth sensitivity management</li><li>Bleeding gums &amp; gum disease</li><li>Bad breath (halitosis)</li><li>Tooth wear &amp; bruxism</li><li>Dry mouth (xerostomia)</li><li>Oral cancer screening</li></ul>
+            <a class="btn btn-wa" data-wa="Hello MJ Dentistry, I'd like to ask about a problem in my mouth."><svg><use href="#i-wa"/></svg>Describe your problem</a>
+          </div>
+          <div class="media"><img src="assets/img/treatment-room.webp" alt="" loading="lazy"><div class="cap">Not sure what it is? A quick check gives peace of mind</div></div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="kids" class="kids">
+  <div class="wrap">
+    <div class="head reveal">
+      <div><div class="eyebrow">Pediatric dentistry</div><h2>Care that grows<br>with your child.</h2></div>
+      <p>Children's teeth need different care at every age. As a specialist pedodontist, Dr. Kirupashree plans each stage so your child's smile develops healthy and strong.</p>
+    </div>
+    <div class="ages reveal">
+      <div class="age"><span class="n">0–3</span><h3>Baby teeth</h3><ul><li>First visit by age 1</li><li>Teething &amp; feeding advice</li><li>Early cavity checks</li></ul></div>
+      <div class="age"><span class="n">3–6</span><h3>Pre-school</h3><ul><li>Fluoride varnish</li><li>Gentle fillings</li><li>Thumb-sucking habits</li></ul></div>
+      <div class="age"><span class="n">6–12</span><h3>Growing smiles</h3><ul><li>Pit &amp; fissure sealants</li><li>Space maintainers</li><li>Early braces check</li></ul></div>
+      <div class="age"><span class="n">12+</span><h3>Teens</h3><ul><li>Braces &amp; aligners</li><li>Sports mouthguards</li><li>Wisdom tooth review</li></ul></div>
+    </div>
+    <div class="first-visit reveal">
+      <img src="assets/img/reception.webp" alt="Friendly reception at MJ Dentistry" loading="lazy">
+      <div class="txt">
+        <div class="eyebrow">Your child's first visit</div>
+        <h3>Calm, playful, and over before they know it.</h3>
+        <div class="steps">
+          <div><span><b>Meet &amp; explore</b><span>Your child meets the doctor and tries the chair, no rush.</span></span></div>
+          <div><span><b>Tell, show, do</b><span>We explain every tool in kid-friendly words before using it.</span></span></div>
+          <div><span><b>Gentle check-up</b><span>A quick look, cleaning and fluoride if needed.</span></span></div>
+          <div><span><b>Tips for parents</b><span>Brushing, diet and habit advice you can use at home.</span></span></div>
+        </div>
+        <a class="btn btn-navy" data-wa="Hello MJ Dentistry, I'd like to book my child's first dental visit.">Book my child's first visit</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="why">
+  <div class="wrap">
+    <div class="head reveal">
+      <div><div class="eyebrow">Why families choose us</div><h2>Your smile, our priority.</h2></div>
+      <p>A modern clinic designed around comfort, hygiene and honest advice.</p>
+    </div>
+    <div class="why-grid reveal">
+      <div class="why-card"><div class="ico"><svg><use href="#i-heart"/></svg></div><h3>Painless, gentle care</h3><p>Modern anaesthesia and a patient approach, especially for nervous children and adults.</p></div>
+      <div class="why-card"><div class="ico"><svg><use href="#i-cash"/></svg></div><h3>Clear plans &amp; costs</h3><p>We explain your options and the full cost before any treatment begins.</p></div>
+      <div class="why-card"><div class="ico"><svg><use href="#i-monitor"/></svg></div><h3>Digital technology</h3><p>Digital X-rays and modern equipment for accurate diagnosis and precise results.</p></div>
+      <div class="why-card"><div class="ico"><svg><use href="#i-shield"/></svg></div><h3>Strict sterilisation</h3><p>Autoclaved instruments and single-use disposables for every patient.</p></div>
+      <div class="why-card"><div class="ico"><svg><use href="#i-family"/></svg></div><h3>Whole-family care</h3><p>Children, parents and grandparents, all looked after in one trusted place.</p></div>
+      <div class="why-card"><div class="ico"><svg><use href="#i-clock"/></svg></div><h3>Evening hours</h3><p>Open until 9 PM Monday to Saturday, with Sunday visits by appointment.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="clinic" style="padding-top:0">
+  <div class="wrap">
+    <div class="head reveal">
+      <div><div class="eyebrow">Inside the clinic</div><h2>Bright, clean and welcoming.</h2></div>
+      <p>Take a look around before your visit. Tap any photo to enlarge it.</p>
+    </div>
+    <div class="gallery reveal">
+      <button class="g-tall" data-full="assets/img/treatment-chair-blue.webp"><img src="assets/img/treatment-chair-blue.webp" alt="Treatment chair" loading="lazy"><span>Treatment room</span></button>
+      <button class="g-wide" data-full="assets/img/signboard-day.webp"><img src="assets/img/signboard-day.webp" alt="Clinic signboard" loading="lazy"><span>Our clinic, Pallikaranai</span></button>
+      <button class="g-tall" data-full="assets/img/reception.webp"><img src="assets/img/reception.webp" alt="Reception desk" loading="lazy"><span>Reception</span></button>
+      <button data-full="assets/img/treatment-chair-grey.webp"><img src="assets/img/treatment-chair-grey.webp" alt="Second treatment chair" loading="lazy"><span>Operatory 2</span></button>
+      <button data-full="assets/img/treatment-room.webp"><img src="assets/img/treatment-room.webp" alt="Treatment room" loading="lazy"><span>Modern equipment</span></button>
+      <button class="g-wide" data-full="assets/img/signboard-night.webp"><img src="assets/img/signboard-night.webp" alt="Signboard lit at night" loading="lazy"><span>Open till 9 PM</span></button>
+      <button class="g-wide" data-full="assets/img/reception-desk.webp"><img src="assets/img/reception-desk.webp" alt="Reception area" loading="lazy" style="object-position:center 30%"><span>Waiting area</span></button>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="reviews reveal">
+      <div class="score">
+        <div class="big">5.0</div>
+        <div class="stars">★★★★★</div>
+        <p>Rated by families on Google</p>
+        <a class="btn btn-white" href="https://www.google.com/maps/search/?api=1&query=MJ+Dentistry+Pallikaranai" target="_blank" rel="noopener">Read reviews on Google</a>
+      </div>
+      <div class="rv-list">
+        <div class="rv"><span class="stars">★★★★★</span><p>[A Google review from a parent: owner to choose]</p><div class="who"><i>A</i><span>Patient name<br><small class="muted">Google review</small></span></div></div>
+        <div class="rv"><span class="stars">★★★★★</span><p>[A Google review about painless treatment: owner to choose]</p><div class="who"><i>B</i><span>Patient name<br><small class="muted">Google review</small></span></div></div>
+        <div class="rv"><span class="stars">★★★★★</span><p>[A Google review about the clinic or doctor: owner to choose]</p><div class="who"><i>C</i><span>Patient name<br><small class="muted">Google review</small></span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="faq">
+  <div class="wrap">
+    <aside class="reveal">
+      <div class="eyebrow">Questions</div>
+      <h2>Parents often ask…</h2>
+      <p class="muted">Can't find your answer? We're happy to help on WhatsApp.</p>
+      <a class="btn btn-wa" data-wa="Hello MJ Dentistry, I have a question."><svg><use href="#i-wa"/></svg>Ask a question</a>
+    </aside>
+    <div class="reveal">
+      <details open><summary>When should my child first see a dentist?</summary><p>By their first birthday, or within six months of the first tooth appearing. Early visits catch problems early and help your child feel comfortable.</p></details>
+      <details><summary>What is a pedodontist?</summary><p>A pedodontist (pediatric dentist) has completed 3 extra years of specialist training (M.D.S) in treating children, including child behaviour, growth and development, and dental care for children with special needs.</p></details>
+      <details><summary>My child is scared of the dentist. What do you do?</summary><p>We use the "tell-show-do" method: we explain, show the instrument, then gently begin. Short, positive first visits build trust. Parents are welcome to stay in the room.</p></details>
+      <details><summary>Do baby teeth really need treatment?</summary><p>Yes. Baby teeth hold space for adult teeth and are needed for eating and speech. Untreated cavities can cause pain, infection and damage to the adult teeth underneath.</p></details>
+      <details><summary>Do you treat adults too?</summary><p>Yes. We are a family dental clinic offering root canals, implants, braces, crowns, cosmetic treatments and more for adults.</p></details>
+      <details><summary>Are you open on Sundays?</summary><p>We are open Monday to Saturday, 10 AM–1 PM and 5–9 PM. Sunday visits are available by prior appointment; message us on WhatsApp to arrange one.</p></details>
+      <details><summary>Will I know the cost before treatment?</summary><p>Yes. After the examination we explain all the options and give you the full cost before any treatment begins.</p></details>
+    </div>
+  </div>
+</section>
+
+<section id="visit" class="visit">
+  <div class="wrap">
+    <div class="enquiry reveal">
+      <div class="eyebrow">Enquire or book</div>
+      <h2>Send us a message.</h2>
+      <p class="muted" style="margin:0">Fill in a few details and WhatsApp opens with your message ready to send. Nothing is stored on this website.</p>
+      <form data-wa-form>
+        <label>Your name<input name="name" required placeholder="e.g. Priya"></label>
+        <label>Who is the appointment for?</label>
+        <div class="seg">
+          <label><input type="radio" name="patient" value="Child" checked><span>My child</span></label>
+          <label><input type="radio" name="patient" value="Adult"><span>Myself / adult</span></label>
+        </div>
+        <div class="row">
+          <label>Concern<select name="concern"><option>Check-up / cleaning</option><option>Child's first visit</option><option>Tooth pain</option><option>Cavity / filling</option><option>Root canal</option><option>Braces / aligners</option><option>Missing teeth / implants</option><option>Teeth whitening</option><option>Gum problem</option><option>Other</option></select></label>
+          <label>Preferred time<select name="time"><option>Morning (10 AM–1 PM)</option><option>Evening (5–9 PM)</option><option>Sunday (by appointment)</option></select></label>
+        </div>
+        <label>Message (optional)<textarea name="message" placeholder="Tell us a little about the problem"></textarea></label>
+        <button class="btn btn-wa" type="submit"><svg><use href="#i-wa"/></svg>Send on WhatsApp</button>
+        <p class="note">Or call <a href="tel:+917708322021">+91 77083 22021</a></p>
+      </form>
+    </div>
+    <div class="info-card reveal">
+      <div><h3 style="margin:0 0 10px">Visit MJ Dentistry</h3><span class="status"><span class="dot" data-open-dot style="display:inline-block;width:8px;height:8px;border-radius:50%;background:#7c8ba3"></span><span data-open-text>Mon–Sat 10 AM–1 PM &amp; 5–9 PM</span></span></div>
+      <div><span class="lbl">Address</span>25A, Palandi Amman Koil St,<br>Pallikaranai, Chennai, Tamil Nadu 600100</div>
+      <div><span class="lbl">Phone &amp; WhatsApp</span><a href="tel:+917708322021">+91 77083 22021</a></div>
+      <div>
+        <span class="lbl">Opening hours</span>
+        <table class="hours" data-hours>
+          <tr data-day="1"><td>Monday</td><td>10–1 · 5–9</td></tr>
+          <tr data-day="2"><td>Tuesday</td><td>10–1 · 5–9</td></tr>
+          <tr data-day="3"><td>Wednesday</td><td>10–1 · 5–9</td></tr>
+          <tr data-day="4"><td>Thursday</td><td>10–1 · 5–9</td></tr>
+          <tr data-day="5"><td>Friday</td><td>10–1 · 5–9</td></tr>
+          <tr data-day="6"><td>Saturday</td><td>10–1 · 5–9</td></tr>
+          <tr data-day="0"><td>Sunday</td><td>By appointment</td></tr>
+        </table>
+      </div>
+      <a class="btn btn-white" href="https://www.google.com/maps/dir/?api=1&destination=MJ+Dentistry+25A+Palandi+Amman+Koil+St+Pallikaranai+Chennai+600100" target="_blank" rel="noopener">Get directions →</a>
+    </div>
+  </div>
+  <div class="wrap"><div class="map reveal"><iframe title="MJ Dentistry location" loading="lazy" src="https://www.google.com/maps?q=MJ+Dentistry,+25A+Palandi+Amman+Koil+St,+Pallikaranai,+Chennai+600100&z=16&output=embed"></iframe></div></div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <div class="brand-f"><img src="assets/logo.webp" alt="MJ Dentistry logo" width="54" height="54"><span><b>MJ Dentistry</b>Pediatric &amp; Family Dentistry</span></div>
+      <p>Your smile, our priority. Specialist children's dentistry and complete family dental care in Pallikaranai, Chennai.</p>
+    </div>
+    <div><h4>Treatments</h4><a href="#treatments">Children's dentistry</a><a href="#treatments">Root canal</a><a href="#treatments">Braces &amp; aligners</a><a href="#treatments">Implants</a><a href="#treatments">Teeth whitening</a></div>
+    <div><h4>Clinic</h4><a href="#doctor">Our dentist</a><a href="#kids">Kids' dentistry</a><a href="#clinic">Gallery</a><a href="#faq">FAQ</a></div>
+    <div><h4>Contact</h4><a href="tel:+917708322021">+91 77083 22021</a><a data-wa>WhatsApp us</a><a href="#visit">25A, Palandi Amman Koil St, Pallikaranai</a></div>
+    <div class="legal"><span>© <span data-year></span> MJ Dentistry, Pallikaranai, Chennai</span><span>Information on this site is general and not a substitute for a dental consultation.</span></div>
+  </div>
+</footer>
+
+<a class="wa-float" data-wa aria-label="Chat with MJ Dentistry on WhatsApp"><span class="bubble">Hi! Questions? Chat with us 👋</span><span class="btn-round"><svg><use href="#i-wa"/></svg></span></a>
+<div class="mbar">
+  <a href="tel:+917708322021" style="background:var(--navy)">Call now</a>
+  <a data-wa style="background:var(--wa)"><svg><use href="#i-wa"/></svg>WhatsApp</a>
+</div>
+
+<dialog id="lightbox"><button aria-label="Close" onclick="this.closest('dialog').close()">×</button><img alt=""></dialog>
+
+<script src="whatsapp.js"></script>
+<script>
+  // Treatment tabs
+  const tabs = document.querySelectorAll(".tx-tab");
+  tabs.forEach((t) => t.addEventListener("click", () => {
+    tabs.forEach((x) => x.setAttribute("aria-selected", x === t));
+    document.querySelectorAll(".tx-panel").forEach((p) => p.classList.toggle("on", p.dataset.panel === t.dataset.tab));
+    if (innerWidth < 1000) t.scrollIntoView({ behavior: "smooth", inline: "center", block: "nearest" });
+  }));
+
+  // Gallery lightbox
+  const lb = document.getElementById("lightbox");
+  document.querySelectorAll("[data-full]").forEach((b) => b.addEventListener("click", () => {
+    lb.querySelector("img").src = b.dataset.full;
+    lb.showModal();
+  }));
+  lb.addEventListener("click", (e) => { if (e.target === lb) lb.close(); });
+
+  // Open-now status, in India time
+  (() => {
+    const parts = Object.fromEntries(new Intl.DateTimeFormat("en-GB", { timeZone: "Asia/Kolkata", weekday: "short", hour: "2-digit", minute: "2-digit", hour12: false })
+      .formatToParts(new Date()).map((p) => [p.type, p.value]));
+    const day = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"].indexOf(parts.weekday);
+    const mins = +parts.hour * 60 + +parts.minute;
+    const open = day !== 0 && ((mins >= 600 && mins < 780) || (mins >= 1020 && mins < 1260));
+    let text;
+    if (open) text = mins < 780 ? "Open now · until 1 PM" : "Open now · until 9 PM";
+    else if (day !== 0 && mins < 600) text = "Closed · opens 10 AM today";
+    else if (day !== 0 && mins < 1020) text = "Closed · opens 5 PM today";
+    else text = day === 6 || day === 0 ? "Closed · Sunday by appointment" : "Closed · opens 10 AM tomorrow";
+    document.querySelectorAll("[data-open-text]").forEach((el) => (el.textContent = text));
+    document.querySelectorAll("[data-open-dot]").forEach((el) => { el.classList.toggle("open", open); if (open) el.style.background = "#34d399"; });
+    document.querySelector(`[data-hours] tr[data-day="${day}"]`)?.classList.add("today");
+  })();
+
+  // Header shadow, reveal on scroll, WhatsApp hint
+  const header = document.querySelector("header");
+  addEventListener("scroll", () => header.classList.toggle("scrolled", scrollY > 10), { passive: true });
+  const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }), { threshold: .12 });
+  document.querySelectorAll(".reveal").forEach((el) => io.observe(el));
+  const wa = document.querySelector(".wa-float");
+  setTimeout(() => { wa.classList.add("hint"); setTimeout(() => wa.classList.remove("hint"), 6000); }, 2500);
+</script>
+</body>
+</html>
